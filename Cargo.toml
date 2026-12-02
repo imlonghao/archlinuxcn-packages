@@ -10,7 +10,7 @@ actix-web = "4.10.2"
 ansi-to-html = "0.2.2"
 bigdecimal = "0.4.8"
 chrono = "0.4.40"
-deadpool-postgres = "0.14.1"
+deadpool-postgres = "0.15.0"
 enum-display-derive = "0.1.1"
 openssl = { version = "0.10.72", features = ["vendored"] }
 pg_bigdecimal = "0.1.5"
