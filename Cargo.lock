@@ -21,9 +21,9 @@ dependencies = [
 
 [[package]]
 name = "actix-http"
-version = "3.22.3"
+version = "3.23.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "538e4a072ba8ac33259db2fbacd60d6a800a0253e47d90f3ae992bbaca7838d6"
+checksum = "7550b3459a56ea1ac7f59809787ddcffb64961d73870932ebfba430c94cc185c"
 dependencies = [
  "actix-codec",
  "actix-service",
@@ -40,6 +40,7 @@ dependencies = [
  "foldhash 0.2.0",
  "futures-core",
  "h2",
+ "hashify",
  "http 0.2.12",
  "httparse",
  "httpdate",
@@ -71,9 +72,9 @@ dependencies = [
 
 [[package]]
 name = "actix-router"
-version = "0.5.4"
+version = "0.5.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "14f8c75c51892f18d9c46150c5ac7beb81c95f78c8b83a634d49f4ca32551fe7"
+checksum = "dce80ac202cae4996a5c69f754bb078447939c78625f242b4577d63f5d895d83"
 dependencies = [
  "bytestring",
  "cfg-if",
@@ -133,9 +134,9 @@ dependencies = [
 
 [[package]]
 name = "actix-web"
-version = "4.23.0"
+version = "4.24.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8e3cb50e0ba178f59687dff34204b4bd3b403c590e76081ea209ccd37c245409"
+checksum = "677b3dc34f47c6ea29d1b3da9b4ca6f8d5a95a28ff6d4b0549ba86dd8ecac185"
 dependencies = [
  "actix-codec",
  "actix-http",
